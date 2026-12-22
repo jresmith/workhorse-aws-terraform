@@ -69,13 +69,16 @@
 
 * [TBD]
 
-## Telemetry
+## Standardise Telemetry (OpenTelemetry)
 
-* Instrument emojo-voto to use Telemetry
+* Deploy Otel Collectors via Helm
+* Configure Workloads telemtry pipeline to use Otel rather than direct into Prometheus
 
-## Tempo (OpenTelemetry)
+## Gather Traces/Spans from Workloads
 
-* Deploy Tempo Helm, (updating Alloy to collect traces) add tempo to grafana
+* Instrument emojo-voto to export Traces/Spans
+* Configure OpenTelemetry Collectors to receive Trace/Span data and export to Jaeger
+* Set up Tempo ot Jaeger UI to visualise Span Data
 
 ## Documentation
 
